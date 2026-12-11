@@ -34,6 +34,24 @@ stage_fixed = true
 name = "lock-mise"
 run = "mise lock && git add -A -- .mise ':(exclude).mise/*.toml'"
 
+# Format staged monorepo configs before refreshing their shared root lock.
+[[pre-commit.jobs]]
+name = "monorepo-mise"
+glob = [".mise.toml", "**/.mise.toml"]
+only = [{ run = 'test -f .mise.toml && test "$(mise config get --file .mise.toml monorepo.lockfile 2>/dev/null)" = true' }]
+run = '''
+set -e
+for file in {staged_files}; do
+    mise -C "$(dirname "$file")" fmt
+done
+mise lock
+git add -A -- mise.lock
+if [ -n "$(git ls-files --cached --others --exclude-standard -- .mise/locks)" ]; then
+    git add -A -- .mise/locks
+fi
+'''
+stage_fixed = true
+
 [pre-commit.commands.format-json]
 glob = ["*.json", "*.json5", "*.jsonc"]
 exclude = [".mise/locks/**"]
