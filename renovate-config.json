@@ -223,6 +223,7 @@
       "matchDepNames": [
         "!aqua:dadav/helm-schema",
         "!helm-unittest/helm-unittest",
+        "!github:oxc-project/oxc",
         "!oxfmt",
         "!shellcheck"
       ],
