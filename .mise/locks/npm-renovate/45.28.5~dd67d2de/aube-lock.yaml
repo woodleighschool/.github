@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       renovate:
-        specifier: 45.28.2
-        version: 45.28.2(supports-color@7.2.0)(typanion@3.14.0)
+        specifier: 45.28.5
+        version: 45.28.5(supports-color@7.2.0)(typanion@3.14.0)
 
 packages:
 
@@ -97,8 +97,8 @@ packages:
     resolution: {integrity: sha512-40hWux8Niu9zgmHhj5t9q7cYaOPDhQq5Dbmvcz2qTLsqvCv9ckIP33Iu0Kt03tiGxVULf1hYCSQ64Y+CQbap6A==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/middleware-sdk-s3@3.972.94':
-    resolution: {integrity: sha512-gkzeashbCxqLOi5fG+666vKGcr+GbLGMgj+gQuD0MyD560D6aPM58kclBbfh7K2Er9RIXM3LowPFh3qSuaWvFg==}
+  '@aws-sdk/middleware-sdk-s3@3.972.95':
+    resolution: {integrity: sha512-i4UnQrMlqcYDgor/Rl0g795ONG2IbPRjH2b1g0Rr7p5WBQJ9n2tbcCRGNRk9fNqVmjk8t0uA+qW5drOP+WpNJA==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/nested-clients@3.998.7':
@@ -848,8 +848,8 @@ packages:
     resolution: {integrity: sha512-/fmHcoczPy5cMcmJ6ex7J7LAwb545V1dNmRrdDGP3hwStg/06IYP56YgBySCSdWGDz2PJYQyDukaR8b8R5o2HA==}
     engines: {node: '>=18.0'}
 
-  cronstrue@3.55.0:
-    resolution: {integrity: sha512-X64mKcVAc96sgBj4jWieEHHBdLdt4MjJFZ/72jrLz+ixgQ0+as1tizKMhDeLKKzNJVaE9Z9vDCTANLSCHpjTYw==}
+  cronstrue@3.59.0:
+    resolution: {integrity: sha512-Cs8K2fvcuNuibTHOwsbuJ3hns1qjlWJTdKUC1HNPq7pqS9I7/qia9z4YFiR8AKz4MFBs7o+64QFHCIieNuYjbg==}
     hasBin: true
 
   cross-spawn@7.1.2:
@@ -1931,8 +1931,8 @@ packages:
   remark@15.0.1:
     resolution: {integrity: sha512-Eht5w30ruCXgFmxVUSlNWQ9iiimq07URKeFS3hNc8cUWy1llX4KDWfyEDZRycMc+znsN9Ux5/tJ/BFdgdOwA3A==}
 
-  renovate@45.28.2:
-    resolution: {integrity: sha512-q9YXVoCPm6+dv37AH89O8l0cawxYBWpgg4kBMaJIN7QDzNz3IWbL94XoXoVlySH5byMgjKku4ABp2YwiJD2dQA==}
+  renovate@45.28.5:
+    resolution: {integrity: sha512-/ZRKAz0dOa9+oV6D10eACOQVs1530zqbbbE+Ws9SCufIP4Tft/or00DT5dYgXbZxVus2NpoUpymMGET8TphAhw==}
     engines: {node: ^24.22.3 || ^26.13.1, pnpm: ^11.0.0}
     hasBin: true
 
@@ -2123,8 +2123,8 @@ packages:
     resolution: {integrity: sha512-to/OxuCk5DeVONcjjODT7aeoRq5NIPPlfPc0tNML+wLlnf6u5BcJz97Uukv3pT3jzorkFhUevylkAiBr+ZmV2w==}
     engines: {node: '>=18'}
 
-  tar@8.1.1:
-    resolution: {integrity: sha512-PKbN6g5KthXDjceiEVoYuwBoa0rZmZL6McGUgGwypU/kS8YEiZdY4ySgvx1y0g/zS4JP9OR5vQMFnfKnf0FyiA==}
+  tar@8.1.2:
+    resolution: {integrity: sha512-yzdgDKPqRFlEYBtTJVP91hT2zyTwadRzAALlGccmGhNYucV2iJyShQLTdSAh/YY9efLmjNjkktsvAwhVg6Sifw==}
     engines: {node: '>=22'}
 
   tinyglobby@0.2.17:
@@ -2423,7 +2423,7 @@ snapshots:
       '@aws-sdk/checksums': 3.1002.9
       '@aws-sdk/core': 3.981.4
       '@aws-sdk/credential-provider-node': 3.972.102
-      '@aws-sdk/middleware-sdk-s3': 3.972.94
+      '@aws-sdk/middleware-sdk-s3': 3.972.95
       '@aws-sdk/signature-v4-multi-region': 3.996.53
       '@aws-sdk/types': 3.975.2
       '@smithy/core': 3.42.0
@@ -2572,7 +2572,7 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/middleware-sdk-s3@3.972.94':
+  '@aws-sdk/middleware-sdk-s3@3.972.95':
     dependencies:
       '@aws-sdk/core': 3.981.4
       '@aws-sdk/signature-v4-multi-region': 3.996.53
@@ -3383,7 +3383,7 @@ snapshots:
 
   croner@11.0.1: {}
 
-  cronstrue@3.55.0: {}
+  cronstrue@3.59.0: {}
 
   cross-spawn@7.1.2:
     dependencies:
@@ -4457,7 +4457,7 @@ snapshots:
       nopt: 10.0.1
       proc-log: 7.0.0
       semver: 7.8.6
-      tar: 8.1.1
+      tar: 8.1.2
       tinyglobby: 0.2.17
       undici: 8.14.1
       which: 7.0.0
@@ -4691,7 +4691,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  renovate@45.28.2(supports-color@7.2.0)(typanion@3.14.0):
+  renovate@45.28.5(supports-color@7.2.0)(typanion@3.14.0):
     dependencies:
       '@aws-sdk/client-codecommit': 3.1176.0
       '@aws-sdk/client-ec2': 3.1176.0
@@ -4747,7 +4747,7 @@ snapshots:
       commander: 15.1.0
       common-tags: 1.8.2
       croner: 11.0.1
-      cronstrue: 3.55.0
+      cronstrue: 3.59.0
       deepmerge: 4.3.1
       dequal: 2.0.3
       detect-indent: 7.0.2
@@ -4806,7 +4806,7 @@ snapshots:
       slugify: 1.6.9
       source-map-support: 0.5.21
       strip-json-comments: 5.1.0
-      tar: 8.1.1
+      tar: 8.1.2
       toml-eslint-parser: 1.0.3
       upath: 3.0.8
       url-join: 6.0.0
@@ -5013,7 +5013,7 @@ snapshots:
       minizlib: 3.1.0
       yallist: 5.0.0
 
-  tar@8.1.1: {}
+  tar@8.1.2: {}
 
   tinyglobby@0.2.17:
     dependencies:
