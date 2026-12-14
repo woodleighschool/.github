@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       renovate:
-        specifier: 45.31.0
-        version: 45.31.0(supports-color@7.2.0)(typanion@3.14.0)
+        specifier: 45.32.3
+        version: 45.32.3(supports-color@7.2.0)(typanion@3.14.0)
 
 packages:
 
@@ -147,8 +147,8 @@ packages:
   '@cdktf/hcl2json@0.21.0':
     resolution: {integrity: sha512-cwX3i/mSJI/cRrtqwEPRfawB7pXgNioriSlkvou8LWiCrrcDe9ZtTbAbu8W1tEJQpe1pnX9VEgpzf/BbM7xF8Q==}
 
-  '@containerbase/base@15.1.28':
-    resolution: {integrity: sha512-7FDQbjqVZb9qyMEfDa35G6b6eMcIsrAPILLS67iNIwseLY50o9bZm6zyvtm+oPww4cw7ev1/zeCdhRlyLArSEA==}
+  '@containerbase/base@15.1.30':
+    resolution: {integrity: sha512-i8D2Caesw2wJJrdcpPz69gFUQwA2HHamFvJeMQsrr/SzWkeN+p43men0lXseALyHamzsQvtLl0C+VYSELrULWg==}
     engines: {node: '>=24.10.0'}
     peerDependencies:
       zod: ^4.0.0
@@ -453,8 +453,8 @@ packages:
       '@opentelemetry/api':
         optional: true
 
-  '@renovatebot/base-image@14.10.0':
-    resolution: {integrity: sha512-b6L7o4HfV3p5glGopqk6Fp6AxAqvWncDvhI1L3xvGEUqXjv2BOhr8JAyyRWiUmGbD2IHFH+dGYpxPDsIxlMhfA==}
+  '@renovatebot/base-image@14.11.2':
+    resolution: {integrity: sha512-D8MtZPioP1FJUixuMc+cLYS/vIgtyZ5uujw1UQ7SCLEOaccp4/s7uhS9dZz3TJqfhIBM88blsG7tc5glkpd+OA==}
     engines: {node: '>=24.10.0'}
     peerDependencies:
       zod: ^4.0.0
@@ -496,8 +496,8 @@ packages:
   '@simple-git/args-pathspec@1.0.4':
     resolution: {integrity: sha512-EtMX6XjRWSastG2SdkmSQByPtJ9dx/NIjnHbpQPCYt62j4RmSx5rgLTGpw0YCjF5h191gZOmBfheOT23cRSFdw==}
 
-  '@simple-git/argv-parser@3.1.0':
-    resolution: {integrity: sha512-Xo+Vagm+DjV0es+cyBEnB/G7zCOV2Cgktdm4RCCqsBbXBwaS16wlr0sx91VU3fb9dY4qns40LPT8k3kkoVNmVA==}
+  '@simple-git/argv-parser@3.1.1':
+    resolution: {integrity: sha512-BWmFv6Bl71JTImR8//UzHT+9LMZhP106K+OXjZO34oa6OT4BIHI5tHFw+4peYGhEikcYFIYVVQ7pI/eqVooyUg==}
 
   '@sindresorhus/is@4.6.0':
     resolution: {integrity: sha512-t09vSN3MdfsyCHoFcTRCH/iUtG7OJ0CsjzB8cjAmKc/va/kIgeDI/TxsigdncE/4be734m0cvIYwNaV4i2XqAw==}
@@ -1422,8 +1422,8 @@ packages:
   lines-and-columns@1.2.4:
     resolution: {integrity: sha512-7ylylesZQ/PV29jhEDl3Ufjo6ZX7gCqJr5F7PKrqc93v7fzSymt1BpwEU8nAUXs8qzzvqhbjhK5QZg6Mt/HkBg==}
 
-  linkify-it@6.1.0:
-    resolution: {integrity: sha512-wJ/TwpSDTLepCrQoYWYIExIKg5Zchex2Nn5yk2mFnB+6PtdkHtyLx742md9csRjjOnGkKIS/RrbY7l8D6gT9Vw==}
+  linkify-it@6.1.1:
+    resolution: {integrity: sha512-4B7ffcyxUpKrsCI6Ddj7Mi2t/qFEJ19jlm6NGczifhnKjEaxYdQuasT3XVUrzuL9vwP4GBP+Vjuz5iPew/ftsg==}
 
   locate-path@8.0.0:
     resolution: {integrity: sha512-XT9ewWAC43tiAV7xDAPflMkG0qOPn2QjHqlgX8FOqmWa/rxnyYDulF9T0F7tRy1u+TVTmK/M//6VIOye+2zDXg==}
@@ -1712,8 +1712,8 @@ packages:
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
     hasBin: true
 
-  node-html-parser@9.0.12:
-    resolution: {integrity: sha512-y1L4or/Bp+FPl6xHavTEz5+abePPU/74V6lO6xH2JBBj/x9UY2zQ5bxajczeyDuXdT4A60LBQ/LLMqVbng/fug==}
+  node-html-parser@9.0.14:
+    resolution: {integrity: sha512-nkPm5km+NNUHiLU04EELU2/W2fFnFLewdDvCknstsqCXlt+2wEXEBLmYZvRBWNLeOGR8K6wur+7HJ+2WgTaHlw==}
 
   nopt@10.0.1:
     resolution: {integrity: sha512-df3sBr/6ax9hSGuC3CspvLlbnX8cP5L5nZwXF8cGN8l0zSWR6BvzmQ6jPUKjvo6+/xdpkNvEcucBNUdBeeV13g==}
@@ -1931,8 +1931,8 @@ packages:
   remark@15.0.1:
     resolution: {integrity: sha512-Eht5w30ruCXgFmxVUSlNWQ9iiimq07URKeFS3hNc8cUWy1llX4KDWfyEDZRycMc+znsN9Ux5/tJ/BFdgdOwA3A==}
 
-  renovate@45.31.0:
-    resolution: {integrity: sha512-2Kxk2jB00y8NzurTtojpdk4qmEIVaSIKVXYaA4Ar7NFMqaWFZuceHXwWY1698nMbIda/22B61wh2k+FhJGWY+g==}
+  renovate@45.32.3:
+    resolution: {integrity: sha512-b1/rSVbgHIKJ4yo55R+D6kaZs7miUuQWIMY2kwe0SgVCpavnmzBS/+aTjfpw3Mkk8IOHZoLDwQTB/pOmUVkIjw==}
     engines: {node: ^24.22.3 || ^26.13.1, pnpm: ^11.0.0}
     hasBin: true
 
@@ -2045,8 +2045,8 @@ packages:
     resolution: {integrity: sha512-bzyZ1e88w9O1iNJbKnOlvYTrWPDl46O1bG0D3XInv+9tkPrxrN8jUUTiFlDkkmKWgn1M6CfIA13SuGqOa9Korw==}
     engines: {node: '>=14'}
 
-  simple-git@4.2.0:
-    resolution: {integrity: sha512-bWMorJRIj46j8avVv0xdkNkYauIZH+qwM7Suc6VybbSVGJBbDPMD7kuhddLXBX2WAGylsd6ipZ/QK4reO9+abw==}
+  simple-git@4.2.1:
+    resolution: {integrity: sha512-umB87Qpd1nZV81rj5ElISBmhknntFMFEskdCaBdNo8uwNWHNXb/AriYwxv58b57tDAzTjwLml6vZ62ElOu7Ddg==}
 
   slugify@1.6.9:
     resolution: {integrity: sha512-vZ7rfeehZui7wQs438JXBckYLkIIdfHOXsaVEUMyS5fHo1483l1bMdo0EDSWYclY0yZKFOipDy4KHuKs6ssvdg==}
@@ -2640,7 +2640,7 @@ snapshots:
     dependencies:
       fs-extra: 11.3.0
 
-  '@containerbase/base@15.1.28(zod@4.6.7)':
+  '@containerbase/base@15.1.30(zod@4.6.7)':
     dependencies:
       semver: 7.8.6
     optionalDependencies:
@@ -2957,9 +2957,9 @@ snapshots:
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
 
-  '@renovatebot/base-image@14.10.0(zod@4.6.7)':
+  '@renovatebot/base-image@14.11.2(zod@4.6.7)':
     dependencies:
-      '@containerbase/base': 15.1.28(zod@4.6.7)
+      '@containerbase/base': 15.1.30(zod@4.6.7)
     optionalDependencies:
       zod: 4.6.7
 
@@ -2979,7 +2979,7 @@ snapshots:
 
   '@renovatebot/osv-offline-db@4.5.13(supports-color@7.2.0)(zod@4.6.7)':
     dependencies:
-      '@containerbase/base': 15.1.28(zod@4.6.7)
+      '@containerbase/base': 15.1.30(zod@4.6.7)
       debug: 4.4.3(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
@@ -3007,7 +3007,7 @@ snapshots:
 
   '@simple-git/args-pathspec@1.0.4': {}
 
-  '@simple-git/argv-parser@3.1.0':
+  '@simple-git/argv-parser@3.1.1':
     dependencies:
       '@simple-git/args-pathspec': 1.0.4
 
@@ -4005,7 +4005,7 @@ snapshots:
 
   lines-and-columns@1.2.4: {}
 
-  linkify-it@6.1.0:
+  linkify-it@6.1.1:
     dependencies:
       uc.micro: 3.0.0
 
@@ -4035,7 +4035,7 @@ snapshots:
     dependencies:
       argparse: 3.0.4
       entities: 8.1.0
-      linkify-it: 6.1.0
+      linkify-it: 6.1.1
       mdurl: 2.1.0
       punycode.js: 2.3.1
       uc.micro: 3.0.0
@@ -4463,7 +4463,7 @@ snapshots:
       which: 7.0.0
     optional: true
 
-  node-html-parser@9.0.12:
+  node-html-parser@9.0.14:
     dependencies:
       css-select: 5.2.2
       entities: 8.1.0
@@ -4691,7 +4691,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  renovate@45.31.0(supports-color@7.2.0)(typanion@3.14.0):
+  renovate@45.32.3(supports-color@7.2.0)(typanion@3.14.0):
     dependencies:
       '@aws-sdk/client-codecommit': 3.1176.0
       '@aws-sdk/client-ec2': 3.1176.0
@@ -4724,7 +4724,7 @@ snapshots:
       '@pnpm/parse-overrides': 1001.0.4
       '@qnighy/marshal': 0.1.3
       '@redis/client': 6.4.0(@opentelemetry/api@1.10.0)
-      '@renovatebot/base-image': 14.10.0(zod@4.6.7)
+      '@renovatebot/base-image': 14.11.2(zod@4.6.7)
       '@renovatebot/detect-tools': 5.0.0
       '@renovatebot/good-enough-parser': 4.0.3
       '@renovatebot/osv-offline': 4.5.13(supports-color@7.2.0)(zod@4.6.7)
@@ -4784,7 +4784,7 @@ snapshots:
       moo: 0.5.3
       ms: 2.1.3
       neotraverse: 1.0.2
-      node-html-parser: 9.0.12
+      node-html-parser: 9.0.14
       p-all: 5.0.1
       p-map: 7.1.2
       p-queue: 10.0.0
@@ -4802,7 +4802,7 @@ snapshots:
       semver-stable: 3.0.0
       semver-utils: 1.1.4
       shlex: 3.0.1
-      simple-git: 4.2.0(supports-color@7.2.0)
+      simple-git: 4.2.1(supports-color@7.2.0)
       slugify: 1.6.9
       source-map-support: 0.5.21
       strip-json-comments: 5.1.0
@@ -4932,12 +4932,12 @@ snapshots:
 
   signal-exit@4.1.0: {}
 
-  simple-git@4.2.0(supports-color@7.2.0):
+  simple-git@4.2.1(supports-color@7.2.0):
     dependencies:
       '@kwsites/file-exists': 1.1.1(supports-color@7.2.0)
       '@kwsites/promise-deferred': 1.1.1
       '@simple-git/args-pathspec': 1.0.4
-      '@simple-git/argv-parser': 3.1.0
+      '@simple-git/argv-parser': 3.1.1
       debug: 4.4.3(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
