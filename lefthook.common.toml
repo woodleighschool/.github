@@ -69,13 +69,13 @@ exclude = [".mise/locks/**"]
 run = "oxfmt --no-error-on-unmatched-pattern {staged_files}"
 stage_fixed = true
 
-[pre-commit.commands.jactionlint]
+[pre-commit.commands.arbitre]
 glob = [
   ".github/workflows/*.{yaml,yml}",
   ".github/actions/**/action.{yaml,yml}",
   "actions/**/action.{yaml,yml}",
 ]
-run = "jactionlint --shellcheck= {staged_files}"
+run = "arbitre --shellcheck= {staged_files}"
 
 [pre-commit.commands.shellcheck]
 glob = ["*.sh"]
