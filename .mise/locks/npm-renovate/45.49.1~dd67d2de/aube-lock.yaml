@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       renovate:
-        specifier: 45.47.6
-        version: 45.47.6(supports-color@7.2.0)(typanion@3.14.0)
+        specifier: 45.49.1
+        version: 45.49.1(supports-color@7.2.0)(typanion@3.14.0)
 
 packages:
 
@@ -147,8 +147,8 @@ packages:
   '@cdktf/hcl2json@0.21.0':
     resolution: {integrity: sha512-cwX3i/mSJI/cRrtqwEPRfawB7pXgNioriSlkvou8LWiCrrcDe9ZtTbAbu8W1tEJQpe1pnX9VEgpzf/BbM7xF8Q==}
 
-  '@containerbase/base@15.1.53':
-    resolution: {integrity: sha512-6lfPzZT621BLtueYs/c1LR3JBv5qEBc3AHIY36CTFZBIa8P0Y4Z8SEGnbwsyVg3XcC7iz2Rpgtm8E6Y7t1GsXg==}
+  '@containerbase/base@15.1.54':
+    resolution: {integrity: sha512-cm4cgvhggzWF4y9dgkvwMvXqs346Vnk3lAAjOr+iOm7yO5vlKXSW2TEta4WuMJtCyzsx/BKtaJYPpqQ43ws7gw==}
     engines: {node: '>=24.10.0'}
     peerDependencies:
       zod: ^4.0.0
@@ -453,8 +453,8 @@ packages:
       '@opentelemetry/api':
         optional: true
 
-  '@renovatebot/base-image@14.17.3':
-    resolution: {integrity: sha512-H28CJ8DJpFptF0DqmhFkjMHd7anK2MyHa5AFtkMWb8dUX6NZ9yBOcmWin5gjAoJrFK+sOwgmFpoSZkt2Kyfcpg==}
+  '@renovatebot/base-image@14.18.4':
+    resolution: {integrity: sha512-iQPB9dQ+ClZd2HciiPze6B+7yOvrC0noKVcysLsVSS+prmVLkdB+w1Xm/xDdfjGkg5+SI07GvrLTDoAI2BszhQ==}
     engines: {node: '>=24.10.0'}
     peerDependencies:
       zod: ^4.0.0
@@ -1279,8 +1279,8 @@ packages:
   humanize-ms@1.2.1:
     resolution: {integrity: sha512-Fl70vYtsAFb/C06PTS9dZBo7ihau+Tu/DNCk/OyHhea07S+aeMWpFFkUaXRa8fI+ScZbEI8dfSxwY7gxZ9SAVQ==}
 
-  ignore@7.0.17:
-    resolution: {integrity: sha512-0c3zcBRlWmcKhcIQWckzkYncJRv5HHB8O32wO/FcWL8DDXWDJgiEF6SX9ThbTv5h/eZ+xJK+VvDjjQ+cQJhp3Q==}
+  ignore@7.0.18:
+    resolution: {integrity: sha512-bI/oTzsM5+A0ZoAToYlhqkGAsbmxf8P2umUxhZXW12h2OzBYmy5BqRITFzd7FIzbS7fK15X4t6JmyzXgzdel+g==}
     engines: {node: '>= 4'}
 
   import-in-the-middle@3.7.2:
@@ -1937,8 +1937,8 @@ packages:
   remark@15.0.1:
     resolution: {integrity: sha512-Eht5w30ruCXgFmxVUSlNWQ9iiimq07URKeFS3hNc8cUWy1llX4KDWfyEDZRycMc+znsN9Ux5/tJ/BFdgdOwA3A==}
 
-  renovate@45.47.6:
-    resolution: {integrity: sha512-9+l2KWBK/f+WCjZqXWFXWz/OrdBTU1hzneCihjvh/ELosEmHj4TCTMB3yRiDHskLw7YOWWDDHH0fFaRj7ohH6w==}
+  renovate@45.49.1:
+    resolution: {integrity: sha512-QiV0MI5Ad6ufIDc8axB7HUjIFGgz9n0RbYwqvW7n/2PTCwivoO3SHCg8KBZLWRpyeC24nqUJdR/NAHfiSPKGWg==}
     engines: {node: ^24.22.3 || ^26.13.1, pnpm: ^11.0.0}
     hasBin: true
 
@@ -2195,8 +2195,8 @@ packages:
     resolution: {integrity: sha512-8iAasVS4wUx0gPLjH8Xtz2PeDzTSiy8QiLGu2DT3X5GU+egFEQhpnbtkehbAwjvDcxIERmCYcysiODFmE3Ud0Q==}
     engines: {node: '>=18'}
 
-  underscore@1.13.8:
-    resolution: {integrity: sha512-DXtD3ZtEQzc7M8m4cXotyHR+FAS18C64asBYY5vqZexfYryNNnDc02W4hKg3rdQuqOYas1jkseX0+nZXjTXnvQ==}
+  underscore@1.13.9:
+    resolution: {integrity: sha512-y2RkMDBH2wfhXRMqposfjiR3ne+4MgNPEjyDYMjIdKwUv3WAjC9GrX+XMcKdZyI/GIGeXxHs530FHjERpQfuRA==}
 
   undici-types@8.9.0:
     resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
@@ -2232,8 +2232,8 @@ packages:
     resolution: {integrity: sha512-YAsrLMIlhfSCm9rga5TZsJ1mXgahs7N0qOTokzU8mFz35hUrYMvVkaEPefI3rEb/vkAWAOj1Km/qdije9RC1kQ==}
     engines: {node: '>=20'}
 
-  url-join@6.0.0:
-    resolution: {integrity: sha512-GrPbZO5/Il4fCWGbvu9nWsanTvCBOPluHf3lzCA+NlfTyObhpt4T6MufVyRj4HAkh3XARV1OTPGHmJfj6LI/jg==}
+  url-join@6.0.1:
+    resolution: {integrity: sha512-GnxPqmfpKlhsqkfIbSeVbQEHWMHAQdK04XAhPx+xIC8ysjS60n2TCfHl3ZV0McoeoMFEtxV0QSjFK/3GKWat4Q==}
     engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
 
   validate-npm-package-name@5.0.0:
@@ -2648,7 +2648,7 @@ snapshots:
     dependencies:
       fs-extra: 11.3.0
 
-  '@containerbase/base@15.1.53(zod@4.6.7)':
+  '@containerbase/base@15.1.54(zod@4.6.7)':
     dependencies:
       semver: 7.8.6
     optionalDependencies:
@@ -2965,9 +2965,9 @@ snapshots:
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
 
-  '@renovatebot/base-image@14.17.3(zod@4.6.7)':
+  '@renovatebot/base-image@14.18.4(zod@4.6.7)':
     dependencies:
-      '@containerbase/base': 15.1.53(zod@4.6.7)
+      '@containerbase/base': 15.1.54(zod@4.6.7)
     optionalDependencies:
       zod: 4.6.7
 
@@ -2987,7 +2987,7 @@ snapshots:
 
   '@renovatebot/osv-offline-db@4.5.13(supports-color@7.2.0)(zod@4.6.7)':
     dependencies:
-      '@containerbase/base': 15.1.53(zod@4.6.7)
+      '@containerbase/base': 15.1.54(zod@4.6.7)
       debug: 4.4.3(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
@@ -3888,7 +3888,7 @@ snapshots:
     dependencies:
       ms: 2.1.3
 
-  ignore@7.0.17: {}
+  ignore@7.0.18: {}
 
   import-in-the-middle@3.7.2:
     dependencies:
@@ -4699,7 +4699,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  renovate@45.47.6(supports-color@7.2.0)(typanion@3.14.0):
+  renovate@45.49.1(supports-color@7.2.0)(typanion@3.14.0):
     dependencies:
       '@aws-sdk/client-codecommit': 3.1176.0
       '@aws-sdk/client-ec2': 3.1176.0
@@ -4732,7 +4732,7 @@ snapshots:
       '@pnpm/parse-overrides': 1001.0.4
       '@qnighy/marshal': 0.1.3
       '@redis/client': 6.4.0(@opentelemetry/api@1.10.0)
-      '@renovatebot/base-image': 14.17.3(zod@4.6.7)
+      '@renovatebot/base-image': 14.18.4(zod@4.6.7)
       '@renovatebot/detect-tools': 5.0.0
       '@renovatebot/good-enough-parser': 4.0.3
       '@renovatebot/osv-offline': 4.5.13(supports-color@7.2.0)(zod@4.6.7)
@@ -4777,7 +4777,7 @@ snapshots:
       got: 16.3.2
       graph-data-structure: 4.5.0
       handlebars: 4.7.10
-      ignore: 7.0.17
+      ignore: 7.0.18
       ini: 6.0.0
       json-dup-key-validator: 1.0.3
       json-stringify-pretty-compact: 4.0.0
@@ -4817,7 +4817,7 @@ snapshots:
       tar: 8.1.8
       toml-eslint-parser: 1.0.3
       upath: 3.0.8
-      url-join: 6.0.0
+      url-join: 6.0.1
       validate-npm-package-name: 7.0.2
       xmldoc: 3.0.0
       yaml: 2.9.1
@@ -5065,7 +5065,7 @@ snapshots:
       js-md4: 0.3.2
       qs: 6.17.2
       tunnel: 0.0.6
-      underscore: 1.13.8
+      underscore: 1.13.9
 
   typedarray-to-buffer@3.1.5:
     dependencies:
@@ -5078,7 +5078,7 @@ snapshots:
 
   uint8array-extras@1.6.0: {}
 
-  underscore@1.13.8: {}
+  underscore@1.13.9: {}
 
   undici-types@8.9.0: {}
 
@@ -5120,7 +5120,7 @@ snapshots:
 
   upath@3.0.8: {}
 
-  url-join@6.0.0: {}
+  url-join@6.0.1: {}
 
   validate-npm-package-name@5.0.0:
     dependencies:
