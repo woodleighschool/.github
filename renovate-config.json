@@ -61,7 +61,11 @@
   ],
   "packageRules": [
     {
-      "matchUpdateTypes": ["major", "minor", "patch"],
+      "matchUpdateTypes": ["major"],
+      "commitMessageExtra": "to {{prettyNewMajor}}"
+    },
+    {
+      "matchUpdateTypes": ["minor", "patch"],
       "commitMessageExtra": "({{currentVersion}} → {{newVersion}})"
     },
     {
