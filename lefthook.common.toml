@@ -32,7 +32,15 @@ stage_fixed = true
 
 [[pre-commit.jobs.group.jobs]]
 name = "lock-mise"
-run = "mise lock && git add -A -- .mise ':(exclude).mise/*.toml'"
+run = '''
+set -e
+mise lock
+for path in .mise/mise.lock .mise/locks; do
+    if [ -n "$(git ls-files --cached --others --exclude-standard -- "$path")" ]; then
+        git add -A -- "$path"
+    fi
+done
+'''
 
 # Format staged monorepo configs before refreshing their shared root lock.
 [[pre-commit.jobs]]
