@@ -213,6 +213,12 @@
       "rangeStrategy": "bump"
     },
     {
+      "description": "Keep Hey API on next until a stable release replaces 0.99.0, which requires the old TypeScript compiler API.",
+      "matchPackageNames": ["@hey-api/openapi-ts"],
+      "matchCurrentValue": "0.0.0-next-*",
+      "allowedVersions": ">0.99.0"
+    },
+    {
       "matchSourceUrls": ["https://github.com/aws/aws-sdk-go-v2{/**,}"],
       "fetchChangeLogs": "off"
     },
