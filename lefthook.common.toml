@@ -42,11 +42,11 @@ for path in .mise/mise.lock .mise/locks; do
 done
 '''
 
-# Format staged monorepo configs before refreshing their shared root lock.
+# Format staged configs before refreshing the root lockfile.
 [[pre-commit.jobs]]
-name = "monorepo-mise"
+name = "root-mise"
 glob = [".mise.toml", "**/.mise.toml"]
-only = [{ run = 'test -f .mise.toml && test "$(mise config get --file .mise.toml monorepo.lockfile 2>/dev/null)" = true' }]
+only = [{ run = 'test -f .mise.toml && test "$(mise config get --file .mise.toml settings.lockfile 2>/dev/null)" = true' }]
 run = '''
 set -e
 for file in {staged_files}; do
