@@ -1,0 +1,35 @@
+[deps]
+run = "pnpm install --frozen-lockfile"
+
+[dev]
+depends = [":deps"]
+run = "pnpm run dev"
+
+[build]
+depends = [":deps"]
+run = "pnpm run build"
+
+[serve]
+depends = [":build"]
+run = "pnpm run serve"
+
+[typecheck]
+depends = [":deps"]
+run = "pnpm run typecheck"
+
+[format]
+run = "pnpm run format"
+
+[fmt-check]
+run = "oxfmt --check"
+
+[lint]
+depends = [":deps"]
+run = "pnpm run lint"
+
+[lint-fix]
+depends = [":deps"]
+run = "pnpm run lint:fix"
+
+[clean]
+run = "rm -rf build .docusaurus .cache-loader"

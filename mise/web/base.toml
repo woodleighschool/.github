@@ -1,0 +1,21 @@
+[deps]
+run = "pnpm install --frozen-lockfile"
+
+[dev]
+depends = [":deps"]
+run = "pnpm run dev"
+
+[build]
+depends = [":deps"]
+run = "pnpm run build"
+
+[lint]
+depends = [":deps"]
+run = "pnpm run lint"
+
+[fmt-check]
+run = "oxfmt --check"
+
+[openapi-types]
+depends = [":deps"]
+run = "pnpm run openapi:types"

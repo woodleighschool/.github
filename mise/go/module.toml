@@ -1,0 +1,11 @@
+[tidy]
+run = "go mod tidy"
+
+[tidy-check]
+run = "go mod tidy -diff"
+
+[vulncheck]
+run = "govulncheck ./..."
+
+[test]
+run = ["go vet ./...", "go test -race -count=1 ./..."]

@@ -1,0 +1,10 @@
+[migration]
+usage = '''
+arg "<name>"
+'''
+run = '''
+goose -dir internal/postgres/migrations create "${usage_name?}" sql
+'''
+
+["migration:validate"]
+run = "goose -dir internal/postgres/migrations validate"

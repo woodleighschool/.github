@@ -1,0 +1,16 @@
+[serve]
+run = "pnpm run preview"
+
+[lint-fix]
+depends = [":deps"]
+run = "pnpm run lint:fix"
+
+[typecheck]
+depends = [":deps"]
+run = "pnpm run typecheck"
+
+[format]
+run = "pnpm run format"
+
+[clean]
+run = "rm -rf dist"

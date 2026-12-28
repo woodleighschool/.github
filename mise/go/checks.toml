@@ -1,0 +1,18 @@
+[deps]
+run = "go mod download"
+
+[lint]
+run = "golangci-lint run"
+
+[lint-fix]
+run = "golangci-lint run --fix"
+
+[format]
+run = "go fmt ./..."
+
+[fmt-check]
+shell = "sh -ec"
+run = '''
+unformatted=$(gofmt -l .) || exit 1
+test -z "$unformatted" || { printf '%s\n' "$unformatted"; exit 1; }
+'''
