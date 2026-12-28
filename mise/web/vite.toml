@@ -13,4 +13,4 @@ run = "pnpm run typecheck"
 run = "pnpm run format"
 
 [clean]
-run = "rm -rf dist"
+run = "git clean -fdX -- dist/"
