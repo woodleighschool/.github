@@ -49,7 +49,7 @@ jobs:
           path: ${{ env.SAFE_SETTINGS_DIR }}
           persist-credentials: false
 
-      - name: Set up mise
+      - name: Setup Mise
         uses: jdx/mise-action@c722c743dbd892aaee8cd40b27c07c71f159aa28 # v5.7.0
         with:
           cache: false
@@ -70,7 +70,7 @@ jobs:
           permission-metadata: read
 
       # Private repos, forks and wood-ops (own labels) are managed separately.
-      - name: Generate deployment-settings.yml
+      - name: Generate Deployment Settings
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
           OWNER: ${{ github.repository_owner }}
@@ -85,7 +85,7 @@ jobs:
           } > deployment-settings.yml
           cat deployment-settings.yml
 
-      - name: Run safe-settings full-sync
+      - name: Sync Settings
         working-directory: ${{ env.SAFE_SETTINGS_DIR }}
         env:
           GH_ORG: ${{ github.repository_owner }}

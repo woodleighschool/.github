@@ -36,7 +36,7 @@ outputs:
 runs:
   using: composite
   steps:
-    - name: Build and sign package
+    - name: Build & Sign Package
       id: package
       shell: bash
       env:

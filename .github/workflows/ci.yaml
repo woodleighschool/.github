@@ -40,13 +40,13 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Set up mise
+      - name: Setup Mise
         uses: jdx/mise-action@c722c743dbd892aaee8cd40b27c07c71f159aa28 # v5.7.0
         with:
           experimental: true
           install_args: --locked node npm:renovate
 
-      - name: Validate Renovate preset
+      - name: Validate Renovate Preset
         run: mise run validate
 
   workflow-lint:
@@ -64,13 +64,13 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Set up mise
+      - name: Setup Mise
         uses: jdx/mise-action@c722c743dbd892aaee8cd40b27c07c71f159aa28 # v5.7.0
         with:
           experimental: true
           install_args: --locked arbitre
 
-      - name: Lint workflows
+      - name: Lint Workflows
         env:
           GH_TOKEN: ${{ github.token }}
         run: arbitre --online --shellcheck= --format github
@@ -85,10 +85,7 @@ jobs:
     timeout-minutes: 15
     permissions: {}
     steps:
-      - name: Any jobs failed?
-        if: ${{ contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled') }}
-        run: exit 1
-
-      - name: All jobs passed or skipped?
-        if: ${{ !(contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled')) }}
-        run: echo "All jobs passed or skipped" && echo "${{ toJSON(needs.*.result) }}"
+      - name: Check Results
+        env:
+          RESULTS: ${{ toJSON(needs.*.result) }}
+        run: jq -e 'all(.[]; . == "success" or . == "skipped")' <<< "$RESULTS"

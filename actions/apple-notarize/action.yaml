@@ -20,7 +20,7 @@ inputs:
 runs:
   using: composite
   steps:
-    - name: Notarize and staple product
+    - name: Notarize & Staple
       shell: bash
       env:
         PRODUCT_PATH: ${{ inputs.product-path }}

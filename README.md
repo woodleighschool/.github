@@ -2,7 +2,7 @@
 
 Org-wide defaults and shared automation for [woodleighschool](https://github.com/woodleighschool), based on [home-operations/.github](https://github.com/home-operations/.github).
 
-## Composite actions
+## Composite Actions
 
 | Action                                               | Purpose                                                       |
 | ---------------------------------------------------- | ------------------------------------------------------------- |

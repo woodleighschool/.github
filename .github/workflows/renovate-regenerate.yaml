@@ -7,13 +7,13 @@ on:
   workflow_dispatch:
     inputs:
       repository:
-        description: Repository name within this organization
+        description: Repository
         required: true
       pull-request:
-        description: Renovate pull request number
+        description: Renovate PR Number
         required: true
       head-sha:
-        description: Pull request head commit to regenerate
+        description: PR Head SHA
         required: true
 
 concurrency:
@@ -46,7 +46,7 @@ jobs:
       MISE_NO_HOOKS: "1"
       MISE_TASK_RUN_AUTO_INSTALL: "false"
     steps:
-      - name: Check Renovate pull request
+      - name: Check Renovate PR
         id: pr
         run: |
           [[ "$REPOSITORY" =~ ^[A-Za-z0-9._-]+$ && "$PR_NUMBER" =~ ^[1-9][0-9]*$ && "$HEAD_SHA" =~ ^[a-f0-9]{40}$ ]]
@@ -81,7 +81,7 @@ jobs:
     timeout-minutes: 5
     steps:
       # Read the PR and main's policy again; neither comes from the generator.
-      - name: Check Renovate pull request
+      - name: Check Renovate PR
         id: pr
         env:
           GH_TOKEN: ${{ github.token }}

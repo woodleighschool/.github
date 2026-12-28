@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       repository:
-        description: Repository name, defaults to this repository
+        description: Repository (Optional)
         required: false
 
 concurrency:
@@ -19,6 +19,7 @@ concurrency:
 
 jobs:
   release-please:
+    name: Release Please
     runs-on: ubuntu-26.04
     timeout-minutes: 15
     permissions:
@@ -28,7 +29,7 @@ jobs:
     env:
       REPOSITORY: ${{ inputs.repository || github.event.repository.name }}
     steps:
-      - name: Check repository name
+      - name: Check Repository
         run: |
           # The name also scopes the token, so a list or pattern is refused.
           if [[ ! "${REPOSITORY}" =~ ^[A-Za-z0-9._-]+$ ]]; then
