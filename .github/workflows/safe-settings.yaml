@@ -69,21 +69,15 @@ jobs:
           owner: ${{ github.repository_owner }}
           permission-metadata: read
 
-      # Private repos, forks and wood-ops (own labels) are managed separately.
+      # wood-ops manages its own labels.
       - name: Generate Deployment Settings
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
           OWNER: ${{ github.repository_owner }}
+        shell: bash
         run: |
-          {
-            echo '---'
-            echo 'restrictedRepos:'
-            echo '  exclude:'
-            echo '    - wood-ops'
-            gh repo list "$OWNER" --limit 200 --json name,isFork,visibility \
-              --jq '.[] | select(.isFork or .visibility != "PUBLIC") | "    - " + .name'
-          } > deployment-settings.yml
-          cat deployment-settings.yml
+          gh api --paginate "orgs/$OWNER/repos?type=sources&per_page=100" |
+            jq -s '{restrictedRepos: {include: [.[][].name | select(. != "wood-ops")]}}' > deployment-settings.yml
 
       - name: Sync Settings
         working-directory: ${{ env.SAFE_SETTINGS_DIR }}
