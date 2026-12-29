@@ -44,19 +44,6 @@
       ],
       "datasourceTemplate": "{{#if datasource}}{{{datasource}}}{{else}}github-releases{{/if}}",
       "versioningTemplate": "{{#if versioning}}{{{versioning}}}{{/if}}"
-    },
-    {
-      "description": "Update shared action pins (per-action prefixed tags)",
-      "customType": "regex",
-      "managerFilePatterns": ["/\\.github/workflows/[^/]+\\.ya?ml$/"],
-      "matchStrings": [
-        "uses: woodleighschool/\\.github/actions/(?<action>[\\w-]+)@(?<currentDigest>[a-f0-9]{40})\\s+#\\s+[\\w-]+-(?<currentValue>v?\\d+\\.\\d+\\.\\d+)"
-      ],
-      "depNameTemplate": "woodleighschool/.github/actions/{{{action}}}",
-      "packageNameTemplate": "woodleighschool/.github",
-      "datasourceTemplate": "github-tags",
-      "extractVersionTemplate": "^{{{action}}}-(?<version>v?\\d+\\.\\d+\\.\\d+)$",
-      "versioningTemplate": "semver-coerced"
     }
   ],
   "packageRules": [
@@ -138,6 +125,16 @@
       "minimumReleaseAge": "3 days"
     },
     {
+      "description": "Keep the action name in each tag until versionCompatibility filters the releases.",
+      "matchManagers": ["github-actions"],
+      "matchDepNames": ["woodleighschool/.github"],
+      "matchDepTypes": ["action"],
+      "matchCurrentValue": "/-v\\d+\\./",
+      "overrideDatasource": "github-tags",
+      "extractVersion": "^(?<version>.+)$",
+      "versionCompatibility": "^(?<compatibility>.+)-(?<version>v\\d+\\.\\d+\\.\\d+)$"
+    },
+    {
       "matchManagers": ["mise"],
       "groupName": "mise tools",
       "groupSlug": "mise-tools",
@@ -174,26 +171,6 @@
       "matchPackageNames": ["react", "react-dom"],
       "groupName": "React runtime",
       "groupSlug": "react-runtime"
-    },
-    {
-      "description": "Leave prefixed action pins to the shared action manager",
-      "matchManagers": ["github-actions"],
-      "matchDepNames": ["woodleighschool/.github"],
-      "matchDepTypes": ["action"],
-      "matchFileNames": [".github/workflows/*.yaml", ".github/workflows/*.yml"],
-      "matchCurrentValue": "/^[\\w-]+-v?\\d+\\.\\d+\\.\\d+$/",
-      "matchJsonata": ["$exists(currentDigest)"],
-      "enabled": false
-    },
-    {
-      "matchManagers": ["custom.regex"],
-      "matchDepNames": ["woodleighschool/.github/actions/*"],
-      "groupName": "github-actions",
-      "minimumReleaseAge": "0 days",
-      "semanticCommitType": "chore",
-      "semanticCommitScope": "github-action",
-      "commitMessageTopic": "action {{depName}}",
-      "commitMessagePrefix": "{{semanticCommitType}}({{semanticCommitScope}}):"
     },
     {
       "matchCategories": ["golang", "js", "python", "rust"],
