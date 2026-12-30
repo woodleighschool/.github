@@ -125,11 +125,11 @@
       "minimumReleaseAge": "3 days"
     },
     {
-      "description": "Keep the action name in each tag until versionCompatibility filters the releases.",
+      "description": "Override the SemVer filter for independently versioned actions.",
       "matchManagers": ["github-actions"],
       "matchDepNames": ["woodleighschool/.github"],
       "matchDepTypes": ["action"],
-      "matchCurrentValue": "/-v\\d+\\./",
+      "matchCurrentValue": "/^[\\w-]+-v\\d+\\.\\d+\\.\\d+$/",
       "overrideDatasource": "github-tags",
       "extractVersion": "^(?<version>.+)$",
       "versionCompatibility": "^(?<compatibility>.+)-(?<version>v\\d+\\.\\d+\\.\\d+)$"
