@@ -46,7 +46,7 @@ jobs:
           experimental: true
           install_args: --locked node npm:renovate
 
-      - name: Validate Renovate Preset
+      - name: Validate Configuration
         run: mise run validate
 
   workflow-lint:

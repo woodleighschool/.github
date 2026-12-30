@@ -1,0 +1,10 @@
+monorepo_root = true
+
+[monorepo]
+config_roots = ["base", "web", "docs"]
+
+[task_config]
+includes = ["../../mise/go/module.toml", "../../mise/backend.toml", "../../mise/goose.toml"]
+
+[tasks.check]
+depends = ["go-fmt-check", "test", "migration:validate"]

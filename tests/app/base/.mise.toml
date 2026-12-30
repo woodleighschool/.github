@@ -1,0 +1,5 @@
+[task_config]
+includes = ["../../../mise/web/base.toml"]
+
+[tasks.check]
+depends = [":build", ":lint"]
