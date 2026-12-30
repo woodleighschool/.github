@@ -43,6 +43,9 @@ labels:
     - name: stale
       color: c5def5
       description: Marked stale by automation due to inactivity
+    - name: stop-updating
+      color: "5319e7"
+      description: Pause Renovate updates on this PR
 
     - name: type/digest
       color: ffec19
