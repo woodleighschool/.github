@@ -9,8 +9,3 @@ rulesets:
           required_status_checks:
             - context: Build Success
               integration_id: 15368
-
-labels:
-  exclude:
-    - name: ^software-request$
-    - name: ^needs-input$

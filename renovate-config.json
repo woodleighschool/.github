@@ -33,7 +33,6 @@
     "**/__fixtures__/**",
     "**/.mise/locks/**"
   ],
-  "gitIgnoredAuthors": ["225126206+woodmin[bot]@users.noreply.github.com"],
   "customManagers": [
     {
       "customType": "regex",
